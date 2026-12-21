@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b0f14" />
+  <title>Ethics &amp; Technology — Study Notes (BO CDA 401)</title>
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-reader">Skip to notes</a>
+
+  <header class="topbar" role="banner">
+    <div class="topbar-left">
+      <button
+        id="menuToggle"
+        class="menu-toggle interactive-btn"
+        type="button"
+        aria-label="Open lecture navigation"
+        aria-expanded="false"
+        aria-controls="sidebarDrawer"
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+      <div class="brand">
+        <span class="brand-title">Ethics &amp; Technology</span>
+        <span class="brand-sub">BO CDA 401 · Study Notes</span>
+      </div>
+    </div>
+
+    <div class="topbar-controls">
+      <span id="progressChip" class="progress-chip" aria-live="polite">0 / 26 read</span>
+
+      <div class="pill-group" role="group" aria-label="Font size">
+        <button id="fontDown" class="icon-btn interactive-btn" type="button" aria-label="Decrease font size" title="Decrease font size">A-</button>
+        <button id="fontUp" class="icon-btn interactive-btn" type="button" aria-label="Increase font size" title="Increase font size">A+</button>
+      </div>
+
+      <div class="pill-group" role="group" aria-label="Color theme">
+        <button class="icon-btn interactive-btn" type="button" data-theme-btn="dark" aria-pressed="true" title="Slate Dark Mode">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <span class="theme-label">Dark</span>
+        </button>
+        <button class="icon-btn interactive-btn" type="button" data-theme-btn="warm" aria-pressed="false" title="Warm Night Mode">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/><circle cx="12" cy="12" r="4"/></svg>
+          <span class="theme-label">Warm</span>
+        </button>
+        <button class="icon-btn interactive-btn" type="button" data-theme-btn="light" aria-pressed="false" title="Soft Paper Light Mode">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <span class="theme-label">Light</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="scroll-progress" aria-hidden="true">
+    <div id="scrollProgressBar" class="scroll-progress-bar"></div>
+  </div>
+
+  <div class="app-shell">
+    <div id="sidebarBackdrop" class="sidebar-backdrop" aria-hidden="true"></div>
+
+    <aside id="sidebarDrawer" class="sidebar" aria-label="Course contents">
+      <div class="sidebar-header">
+        <span class="sidebar-title">Course Navigator</span>
+        <button id="closeDrawer" class="close-drawer-btn interactive-btn" type="button" aria-label="Close navigation">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="sidebar-tools">
+        <div class="mode-tabs" role="tablist" aria-label="Content mode">
+          <button id="tabNotes" class="mode-tab interactive-btn" type="button" role="tab" aria-selected="true">Study Notes</button>
+          <button id="tabQuizzes" class="mode-tab interactive-btn" type="button" role="tab" aria-selected="false">Quizzes (78)</button>
+        </div>
+
+        <div class="search-box">
+          <svg class="search-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input
+            id="searchInput"
+            class="search-input"
+            type="search"
+            placeholder="Search all notes &amp; quizzes..."
+            aria-label="Search all notes and quizzes"
+          />
+          <button id="searchClear" class="search-clear" type="button" aria-label="Clear search">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <nav id="navList" class="nav-scroll" aria-label="Lectures and quizzes"></nav>
+    </aside>
+
+    <main id="main-reader" class="reader-main" tabindex="-1">
+      <div id="readerContainer" class="reader-container"></div>
+    </main>
+
+    <aside id="pageToc" class="page-toc" aria-label="On this page">
+      <div class="page-toc-title">On This Page</div>
+      <div id="pageTocList"></div>
+    </aside>
+  </div>
+
+  <button id="backToTop" class="back-to-top interactive-btn" type="button" aria-label="Back to top" title="Back to top">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <script src="js/notes-data.js"></script>
+  <script src="js/markdown.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
